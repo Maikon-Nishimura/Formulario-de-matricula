@@ -1,3 +1,11 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+
 :root{
 --font-family: 'poppins', sans-serif;
 --text: 400 1rem/1.5 var(--font-family);
@@ -18,3 +26,6 @@
 
 }
 
+body {
+  overflow: hidden;
+}
